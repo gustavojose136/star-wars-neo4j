@@ -1,6 +1,19 @@
-# 🌟 Star Wars Knowledge Graph QA System
+<div align="center">
 
-Sistema inteligente de perguntas e respostas sobre o universo Star Wars, construído com Neo4j, LangChain e Google Gemini.
+# 🌌 Star Wars Knowledge Graph QA
+
+**Pergunte qualquer coisa sobre Star Wars em linguagem natural: um grafo de conhecimento em Neo4j responde, com LangChain e Google Gemini**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Neo4j_5-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+
+</div>
+
+---
+
 
 ## 🎬 Demonstração
 
